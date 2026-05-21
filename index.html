@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MultiSchool — Modern multi-school platform</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">MultiSchool</a>
+      <nav class="nav" id="mainNav">
+        <a href="#schools">Schools</a>
+        <a href="#programs">Programs</a>
+        <a href="#events">Events</a>
+        <a href="#contact" class="btn-outline">Contact</a>
+        <a href="auth.html" class="btn">Login</a>
+      </nav>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    
+
+    <section id="schools" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured schools</h2>
+          <p class="muted">Browse a selection of partnered schools across locations and programs.</p>
+          <img class="section-illustration" src="images/college class-bro.svg" alt="School collaboration illustration">
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-media"><img src="images/college class-bro.svg" alt="Riverside Academy illustration"></div>
+            <div class="card-body">
+              <h3>Riverside Academy</h3>
+              <p class="muted">STEM-focused curriculum for grades 6–12.</p>
+              <div class="card-actions">
+                <a class="link" href="#">View profile</a>
+                <a class="btn small" href="#">Apply</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media"><img src="images/college class-amico.svg" alt="Maple Leaf High illustration"></div>
+            <div class="card-body">
+              <h3>Maple Leaf High</h3>
+              <p class="muted">Comprehensive arts and athletics programs.</p>
+              <div class="card-actions">
+                <a class="link" href="#">View profile</a>
+                <a class="btn small" href="#">Apply</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media"><img src="images/Coding workshop-amico.svg" alt="Elmwood Preparatory illustration"></div>
+            <div class="card-body">
+              <h3>Elmwood Preparatory</h3>
+              <p class="muted">College-prep with individualized coaching.</p>
+              <div class="card-actions">
+                <a class="link" href="#">View profile</a>
+                <a class="btn small" href="#">Apply</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs" class="section alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Programs & Tracks</h2>
+          <p class="muted">Specialized learning pathways designed for student success, engagement, and career readiness.</p>
+        </div>
+        <div class="three-grid">
+          <article class="feature">
+            <img class="feature-icon" src="images/Coding workshop-amico.svg" alt="Coding and STEM illustration">
+            <h3>STEM</h3>
+            <p>Robotics, coding, and applied sciences with hands-on labs and mentor-led challenges.</p>
+            <ul class="feature-list">
+              <li>Project-based learning</li>
+              <li>Industry-aligned curriculum</li>
+            </ul>
+            <a class="link" href="#">Explore STEM</a>
+          </article>
+          <article class="feature">
+            <img class="feature-icon" src="images/college class-amico.svg" alt="Arts and design illustration">
+            <h3>Arts</h3>
+            <p>Creative studios, performance showcases, and portfolio development for emerging artists.</p>
+            <ul class="feature-list">
+              <li>Design thinking workshops</li>
+              <li>Interdisciplinary showcases</li>
+            </ul>
+            <a class="link" href="#">Discover Arts</a>
+          </article>
+          <article class="feature">
+            <img class="feature-icon" src="images/High School-rafiki.svg" alt="Leadership illustration">
+            <h3>Leadership</h3>
+            <p>Leadership labs, mentorship programs, and community impact projects that build confidence.</p>
+            <ul class="feature-list">
+              <li>Mentor-led cohorts</li>
+              <li>Real-world leadership labs</li>
+            </ul>
+            <a class="link" href="#">View Leadership</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="events" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Upcoming events</h2>
+          <p class="muted">Keep students and families connected with campus events, open houses, and showcase days.</p>
+        </div>
+        <div class="events-grid">
+          <article class="event-card">
+            <h3>Open House Week</h3>
+            <p>Invite prospective students and families to explore campus life and learning spaces.</p>
+            <span class="event-chip">May 28</span>
+          </article>
+          <article class="event-card">
+            <h3>STEM Showcase</h3>
+            <p>Student teams present hands-on projects and innovation from our coding labs.</p>
+            <span class="event-chip">Jun 10</span>
+          </article>
+          <article class="event-card">
+            <h3>Leadership Summit</h3>
+            <p>Development sessions for student leaders, mentors, and campus ambassadors.</p>
+            <span class="event-chip">Jun 22</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Contact & Demo</h2>
+          <p class="muted">Request a demo or ask about onboarding for your district.</p>
+          <img class="section-illustration" src="images/High School-rafiki.svg" alt="Contact illustration">
+        </div>
+        <div class="contact-grid">
+          <form class="contact-form" id="contactForm">
+            <div class="form-grid">
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" required>
+              </label>
+              <label>
+                <span>Email</span>
+                <input type="email" name="email" required>
+              </label>
+              <label class="full">
+                <span>Message</span>
+                <textarea name="message" rows="4"></textarea>
+              </label>
+            </div>
+            <p>
+              <button class="btn" type="submit">Send request</button>
+              <span id="formMsg" class="muted"></span>
+            </p>
+          </form>
+          <div class="contact-visual">
+            <img src="images/Education-amico.svg" alt="Illustration of a school community">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav class="footer-nav">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Careers</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login & Register — MultiSchool</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">MultiSchool</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="index.html#schools">Schools</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="auth.html" class="btn">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="authPage" class="auth-page">
+    <div class="container auth-card">
+      <div class="auth-visual">
+        <img src="images/Education-amico.svg" alt="Illustration of students and learning" />
+      </div>
+      <div class="auth-panel">
+        <div class="auth-intro">
+          <strong>Welcome back!</strong>
+          <p>Sign in to your account or create a new profile to access student dashboards, courses, and school resources.</p>
+        </div>
+
+        <div class="auth-switch">
+          <button id="showLogin" class="form-toggle active" type="button">Login</button>
+          <button id="showRegister" class="form-toggle" type="button">Register</button>
+        </div>
+
+        <div id="authMsg" class="auth-message" aria-live="polite"></div>
+
+        <form id="loginForm" class="auth-form" novalidate>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required placeholder="you@example.com">
+          </label>
+          <label>
+            <span>Password</span>
+            <input type="password" name="password" required placeholder="Enter your password">
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" name="remember">
+            Remember me
+          </label>
+          <button class="btn" type="submit">Sign in</button>
+        </form>
+
+        <form id="registerForm" class="auth-form" style="display:none;" novalidate>
+          <label>
+            <span>Full name</span>
+            <input type="text" name="name" required placeholder="Jane Doe">
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required placeholder="you@example.com">
+          </label>
+          <label>
+            <span>Password</span>
+            <input type="password" name="password" required placeholder="Create a password">
+          </label>
+          <label>
+            <span>Confirm password</span>
+            <input type="password" name="confirmPassword" required placeholder="Re-enter password">
+          </label>
+          <button class="btn" type="submit">Create account</button>
+        </form>
+
+        <p class="form-note">This is a demo form; no real authentication is performed.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>MultiSchool</strong>
+        <p class="muted">Login and registration forms built with modern UI styles.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Support</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

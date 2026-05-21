@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" rx="20" fill="#071429" />
+  <g transform="translate(60,40)" fill="#0ea5a4">
+    <rect x="0" y="140" width="220" height="120" rx="12" opacity="0.15" />
+    <rect x="260" y="60" width="240" height="200" rx="12" opacity="0.18" />
+    <rect x="120" y="0" width="360" height="80" rx="12" opacity="0.22" />
+  </g>
+  <g transform="translate(440,260)" fill="#68d391" opacity="0.95">
+    <circle cx="60" cy="40" r="32" />
+    <rect x="110" y="10" width="120" height="60" rx="10" />
+  </g>
+  <text x="50" y="470" fill="#9fb8c8" font-size="20" font-family="Segoe UI, Arial">MultiSchool — illustration placeholder</text>
+</svg>
